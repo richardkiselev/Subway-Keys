@@ -85,3 +85,17 @@ Hopefully when I plug in my headphones and start testing, it'll be faster (since
 That's it for today.
 
 **Today's time: 57 minutes**
+
+# December 5
+
+IT WORKS!
+
+I did most of the terminal stuff yesterday. Today, I just had to wake everything up, connect stuff, and ta-da! I can now recieve notes after pressing a key on the MIDI keyboard. Right now I'm testing startup procedures. While I can get it to work via SSH on a laptop, the whole point is to NOT have the laptop on the subway. So I've been turning everything on and off, getting it to initialize.
+
+I found a pair of earphones, which work well. I've also connected the pi to a charging bank instead of my desktop charger, and it worked perfectly. I think I'll take it to the subway soon, I just have to confirm it works as a portable device.
+
+Also, I _might_ want to come up with a better way of storing this. Right now, all my components are sitting in a Ziploc bag, which DOES fit in my coat, but could melt. I don't know. I'll see what happens during the test.
+
+Here's the hardware:
+
+![hardware setup](finalsetup.jpg)
