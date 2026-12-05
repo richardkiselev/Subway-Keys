@@ -99,3 +99,11 @@ Also, I _might_ want to come up with a better way of storing this. Right now, al
 Here's the hardware:
 
 ![hardware setup](finalsetup.jpg)
+
+I'm also writing a lot today. Obviously this journal, but also my [explanation document](explanation.md) and README.
+
+It's taking a surprising amount of time to debug and test. I'm having to write another script to automatically connect MIDI inputs to FluidSynth, since that's what isn't happening upon reboot.
+
+_THERE_ we go! After a minute or so to boot up, the Pi is playing on its own. Soon, I'll test it on the subway. But the system works for now.
+
+**Today's time: 2 hr 6 min**
