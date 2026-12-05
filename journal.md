@@ -64,3 +64,24 @@ I might as well install FluidSynth and the MIDI Soundfont. I swear to God, it to
 Okay... slight hiccup. I... don't actually have the headphones. I _THOUGHT_ I did. But it turns out my backup pair was actually wireless this whole time. So I'll have to find wired headphones. Not much of an issue. Pretty sure there are at least 3 pairs around the house. But I won't go looking this late at night. I'll continue tomorrow. All the other Powershell stuff worked pretty well. Software is set up. I think I just need to connect headphones, add some code, troubleshoot, and figure out how to make it actually work on the REAL subway.
 
 **Today's time: 2 hr 24 minutes**
+
+# December 4
+
+My Pi has been connected to an energy source and to the Nektar. I just have to finish setting up the code, which I can do in a few hours.
+
+I've been screwing around in Powershell. Two windows, actually. It's really hard to work with, and it's entirely new to me. But I'm slowly making progress.
+
+![image](https://cdn.hackclub.com/01a24350-e61a-70e6-b4b6-41b233aad819/paste-1796425706126.png)
+
+Lots of testing and debugging. Using a command to read all input from my keyboard. There was a delay, so I screwed around with my scripts. Still not fixed. I can't tell if it's
+
+1. lag from my laptop
+2. lag from my Pi
+3. lag from Wi-Fi
+4. built-in latency
+
+Hopefully when I plug in my headphones and start testing, it'll be faster (since it doesn't need to go through my computer screen and the internet). Speaking of which... don't have any wired headphones. I looked around today, but couldn't find any. Either I find a pair tomorrow, or I buy one for cheap.
+
+That's it for today.
+
+**Today's time: 57 minutes**
