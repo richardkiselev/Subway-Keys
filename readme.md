@@ -10,4 +10,4 @@ For an explanation of how it works, see [explanation.md](explanation.md).
 
 For my journal, see [journal.md](journal.md).
 
-Total hours:
+Total hours: 5.5 hours (+ 30 min testing)
